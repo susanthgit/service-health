@@ -7,11 +7,11 @@
     "last_modified": "2026-11-30T20:29:40.667000+00:00"
   },
   {
-    "id": "MO1574146",
-    "status": "falsePositive",
-    "is_resolved": true,
-    "update_count": 4,
-    "last_modified": "2026-11-30T19:24:59.033000+00:00"
+    "id": "IT1575659",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 8,
+    "last_modified": "2026-12-02T04:13:31.523000+00:00"
   },
   {
     "id": "MO1565800",
@@ -52,8 +52,8 @@
     "id": "MO1557494",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 5,
-    "last_modified": "2026-11-24T23:32:31.383000+00:00"
+    "update_count": 6,
+    "last_modified": "2026-12-01T23:12:58.073000+00:00"
   },
   {
     "id": "TM1551945",
