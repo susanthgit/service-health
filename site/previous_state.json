@@ -1,5 +1,12 @@
 [
   {
+    "id": "IT1583188",
+    "status": "investigating",
+    "is_resolved": false,
+    "update_count": 3,
+    "last_modified": "2026-12-07T23:20:53.843000+00:00"
+  },
+  {
     "id": "OP1579886",
     "status": "serviceDegradation",
     "is_resolved": false,
@@ -21,6 +28,13 @@
     "last_modified": "2026-12-04T21:32:15.913000+00:00"
   },
   {
+    "id": "MO1583035",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 2,
+    "last_modified": "2026-12-07T18:48:26.463000+00:00"
+  },
+  {
     "id": "CW1579105",
     "status": "serviceRestored",
     "is_resolved": true,
@@ -29,17 +43,17 @@
   },
   {
     "id": "TM1578723",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 5,
-    "last_modified": "2026-12-05T02:05:00.967000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 6,
+    "last_modified": "2026-12-08T02:13:09.803000+00:00"
   },
   {
     "id": "TM1577123",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 2,
-    "last_modified": "2026-12-04T21:40:17.463000+00:00"
+    "update_count": 3,
+    "last_modified": "2026-12-07T17:42:31.400000+00:00"
   },
   {
     "id": "MO1574193",
@@ -129,15 +143,15 @@
     "id": "CR1550885",
     "status": "postIncidentReviewPublished",
     "is_resolved": true,
-    "update_count": 7,
-    "last_modified": "2026-11-18T20:56:27.450000+00:00"
+    "update_count": 8,
+    "last_modified": "2026-12-07T18:40:16.713000+00:00"
   },
   {
     "id": "MO1550821",
     "status": "postIncidentReviewPublished",
     "is_resolved": true,
-    "update_count": 39,
-    "last_modified": "2026-11-21T01:06:28.160000+00:00"
+    "update_count": 40,
+    "last_modified": "2026-12-07T23:16:20.700000+00:00"
   },
   {
     "id": "TM1550488",
@@ -684,19 +698,5 @@
     "is_resolved": true,
     "update_count": 6,
     "last_modified": "2026-11-17T22:34:34.630000+00:00"
-  },
-  {
-    "id": "TM1504581",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 10,
-    "last_modified": "2026-11-10T20:15:54.460000+00:00"
-  },
-  {
-    "id": "TM1506205",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 9,
-    "last_modified": "2026-10-16T04:35:46.683000+00:00"
   }
 ]
