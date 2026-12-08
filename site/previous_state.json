@@ -3,8 +3,8 @@
     "id": "IT1583188",
     "status": "investigating",
     "is_resolved": false,
-    "update_count": 3,
-    "last_modified": "2026-12-07T23:20:53.843000+00:00"
+    "update_count": 5,
+    "last_modified": "2026-12-08T18:03:14.447000+00:00"
   },
   {
     "id": "OP1579886",
@@ -53,7 +53,7 @@
     "status": "serviceDegradation",
     "is_resolved": false,
     "update_count": 3,
-    "last_modified": "2026-12-07T17:42:31.400000+00:00"
+    "last_modified": "2026-12-08T15:40:46.590000+00:00"
   },
   {
     "id": "MO1574193",
