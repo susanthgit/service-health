@@ -1,17 +1,17 @@
 [
   {
-    "id": "CP1584528",
+    "id": "TM1585662",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 3,
-    "last_modified": "2026-12-09T01:11:43.320000+00:00"
+    "update_count": 2,
+    "last_modified": "2026-12-09T17:31:53.093000+00:00"
   },
   {
     "id": "IT1583188",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 6,
-    "last_modified": "2026-12-08T22:39:49.613000+00:00"
+    "update_count": 7,
+    "last_modified": "2026-12-09T16:06:05.160000+00:00"
   },
   {
     "id": "CP1579782",
@@ -19,6 +19,13 @@
     "is_resolved": true,
     "update_count": 2,
     "last_modified": "2026-12-08T22:24:49.510000+00:00"
+  },
+  {
+    "id": "DZ1585653",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 2,
+    "last_modified": "2026-12-09T17:05:31.597000+00:00"
   },
   {
     "id": "MP1579270",
@@ -54,6 +61,13 @@
     "is_resolved": false,
     "update_count": 3,
     "last_modified": "2026-12-08T15:40:46.590000+00:00"
+  },
+  {
+    "id": "CP1584528",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 5,
+    "last_modified": "2026-12-09T06:54:18.917000+00:00"
   },
   {
     "id": "MO1574193",
@@ -150,8 +164,8 @@
     "id": "MO1550821",
     "status": "postIncidentReviewPublished",
     "is_resolved": true,
-    "update_count": 40,
-    "last_modified": "2026-12-07T23:16:20.700000+00:00"
+    "update_count": 41,
+    "last_modified": "2026-12-09T16:03:23.290000+00:00"
   },
   {
     "id": "TM1550488",
@@ -684,19 +698,5 @@
     "is_resolved": true,
     "update_count": 4,
     "last_modified": "2026-10-08T18:40:27.403000+00:00"
-  },
-  {
-    "id": "CP1491697",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 4,
-    "last_modified": "2026-10-08T17:41:17.730000+00:00"
-  },
-  {
-    "id": "DZ1490573",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 5,
-    "last_modified": "2026-10-07T20:47:50.730000+00:00"
   }
 ]
