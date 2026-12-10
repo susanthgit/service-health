@@ -1,17 +1,17 @@
 [
   {
     "id": "TM1585662",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 2,
-    "last_modified": "2026-12-09T17:31:53.093000+00:00"
+    "status": "falsePositive",
+    "is_resolved": true,
+    "update_count": 3,
+    "last_modified": "2026-12-09T18:53:13.023000+00:00"
   },
   {
-    "id": "IT1583188",
+    "id": "SP1585383",
     "status": "serviceDegradation",
     "is_resolved": false,
     "update_count": 7,
-    "last_modified": "2026-12-09T16:06:05.160000+00:00"
+    "last_modified": "2026-12-10T03:07:12.090000+00:00"
   },
   {
     "id": "CP1579782",
@@ -24,8 +24,8 @@
     "id": "DZ1585653",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 2,
-    "last_modified": "2026-12-09T17:05:31.597000+00:00"
+    "update_count": 7,
+    "last_modified": "2026-12-10T05:43:08.570000+00:00"
   },
   {
     "id": "MP1579270",
@@ -54,6 +54,13 @@
     "is_resolved": true,
     "update_count": 6,
     "last_modified": "2026-12-08T02:13:09.803000+00:00"
+  },
+  {
+    "id": "IT1583188",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 9,
+    "last_modified": "2026-12-09T22:25:23.287000+00:00"
   },
   {
     "id": "TM1577123",
@@ -631,10 +638,10 @@
   },
   {
     "id": "OP1579886",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 2,
-    "last_modified": "2026-12-08T21:07:34.797000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 3,
+    "last_modified": "2026-12-09T21:18:24.293000+00:00"
   },
   {
     "id": "MO1506255",
@@ -691,12 +698,5 @@
     "is_resolved": true,
     "update_count": 4,
     "last_modified": "2026-10-09T17:33:07.280000+00:00"
-  },
-  {
-    "id": "EX1491694",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 4,
-    "last_modified": "2026-10-08T18:40:27.403000+00:00"
   }
 ]
