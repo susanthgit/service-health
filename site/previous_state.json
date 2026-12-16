@@ -8,10 +8,10 @@
   },
   {
     "id": "TM1593875",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 6,
-    "last_modified": "2026-12-16T00:58:16.207000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 7,
+    "last_modified": "2026-12-16T06:43:53.923000+00:00"
   },
   {
     "id": "MO1592114",
@@ -92,10 +92,10 @@
   },
   {
     "id": "CP1590539",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 12,
-    "last_modified": "2026-12-15T13:20:45.717000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 13,
+    "last_modified": "2026-12-16T06:00:26.850000+00:00"
   },
   {
     "id": "MO1589093",
