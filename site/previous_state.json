@@ -14,13 +14,6 @@
     "last_modified": "2026-12-16T06:43:53.923000+00:00"
   },
   {
-    "id": "MO1592114",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 3,
-    "last_modified": "2026-12-15T19:49:49.390000+00:00"
-  },
-  {
     "id": "EX1591961",
     "status": "serviceDegradation",
     "is_resolved": false,
@@ -29,10 +22,10 @@
   },
   {
     "id": "MO1591835",
-    "status": "serviceRestored",
+    "status": "postIncidentReviewPublished",
     "is_resolved": true,
-    "update_count": 7,
-    "last_modified": "2026-12-14T17:35:51.600000+00:00"
+    "update_count": 8,
+    "last_modified": "2026-12-16T19:12:32.677000+00:00"
   },
   {
     "id": "IT1591859",
@@ -40,13 +33,6 @@
     "is_resolved": true,
     "update_count": 2,
     "last_modified": "2026-12-14T15:04:51.773000+00:00"
-  },
-  {
-    "id": "CW1591177",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 9,
-    "last_modified": "2026-12-16T01:52:06.823000+00:00"
   },
   {
     "id": "MO1590653",
@@ -106,10 +92,17 @@
   },
   {
     "id": "CP1592609",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 5,
-    "last_modified": "2026-12-16T01:52:02.763000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 6,
+    "last_modified": "2026-12-16T16:05:44.237000+00:00"
+  },
+  {
+    "id": "CW1591177",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 10,
+    "last_modified": "2026-12-16T16:05:31.880000+00:00"
   },
   {
     "id": "TM1591266",
@@ -250,6 +243,13 @@
     "is_resolved": true,
     "update_count": 2,
     "last_modified": "2026-12-04T04:05:31.717000+00:00"
+  },
+  {
+    "id": "MO1592114",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 4,
+    "last_modified": "2026-12-16T20:33:31.730000+00:00"
   },
   {
     "id": "MO1565800",
