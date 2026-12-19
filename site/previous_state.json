@@ -3,8 +3,8 @@
     "id": "TM1598752",
     "status": "investigating",
     "is_resolved": false,
-    "update_count": 1,
-    "last_modified": "2026-12-18T20:20:00.853000+00:00"
+    "update_count": 3,
+    "last_modified": "2026-12-18T23:26:05.240000+00:00"
   },
   {
     "id": "TM1597452",
@@ -73,8 +73,8 @@
     "id": "TM1598497",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 1,
-    "last_modified": "2026-12-18T17:28:52.293000+00:00"
+    "update_count": 2,
+    "last_modified": "2026-12-18T22:42:19.780000+00:00"
   },
   {
     "id": "MO1590653",
@@ -157,8 +157,8 @@
     "id": "MO1588495",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 9,
-    "last_modified": "2026-12-18T00:30:12.743000+00:00"
+    "update_count": 10,
+    "last_modified": "2026-12-19T00:29:29.327000+00:00"
   },
   {
     "id": "WP1588978",
@@ -381,8 +381,8 @@
     "id": "MO1550821",
     "status": "postIncidentReviewPublished",
     "is_resolved": true,
-    "update_count": 43,
-    "last_modified": "2026-12-16T00:33:25.737000+00:00"
+    "update_count": 44,
+    "last_modified": "2026-12-19T00:53:29.997000+00:00"
   },
   {
     "id": "TM1550488",
