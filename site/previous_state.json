@@ -1,5 +1,12 @@
 [
   {
+    "id": "EX1603698",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 5,
+    "last_modified": "2026-12-23T12:10:46.067000+00:00"
+  },
+  {
     "id": "SP1603643",
     "status": "serviceDegradation",
     "is_resolved": false,
@@ -691,12 +698,5 @@
     "is_resolved": true,
     "update_count": 4,
     "last_modified": "2026-10-26T21:36:51.203000+00:00"
-  },
-  {
-    "id": "TM1526111",
-    "status": "postIncidentReviewPublished",
-    "is_resolved": true,
-    "update_count": 7,
-    "last_modified": "2026-11-03T01:38:33.217000+00:00"
   }
 ]
