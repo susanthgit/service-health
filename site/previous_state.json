@@ -1,5 +1,19 @@
 [
   {
+    "id": "CP1604730",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 1,
+    "last_modified": "2026-12-23T23:00:29.433000+00:00"
+  },
+  {
+    "id": "CW1604652",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 2,
+    "last_modified": "2026-12-23T23:06:05.420000+00:00"
+  },
+  {
     "id": "EX1603698",
     "status": "serviceDegradation",
     "is_resolved": false,
@@ -684,19 +698,5 @@
     "is_resolved": true,
     "update_count": 6,
     "last_modified": "2026-11-23T18:38:03.587000+00:00"
-  },
-  {
-    "id": "EX1537187",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 6,
-    "last_modified": "2026-11-04T04:03:54.507000+00:00"
-  },
-  {
-    "id": "DZ1526431",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 4,
-    "last_modified": "2026-10-26T21:36:51.203000+00:00"
   }
 ]
