@@ -22,10 +22,10 @@
   },
   {
     "id": "EX1601679",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 8,
-    "last_modified": "2026-12-23T18:40:33.650000+00:00"
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 9,
+    "last_modified": "2026-12-24T16:59:14.617000+00:00"
   },
   {
     "id": "WP1599005",
