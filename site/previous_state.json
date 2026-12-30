@@ -1,5 +1,12 @@
 [
   {
+    "id": "TM1611196",
+    "status": "serviceDegradation",
+    "is_resolved": false,
+    "update_count": 2,
+    "last_modified": "2026-12-30T18:48:40.210000+00:00"
+  },
+  {
     "id": "EX1603698",
     "status": "serviceRestored",
     "is_resolved": true,
@@ -38,8 +45,8 @@
     "id": "EX1598977",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 8,
-    "last_modified": "2026-12-29T17:43:53.577000+00:00"
+    "update_count": 9,
+    "last_modified": "2026-12-30T17:36:52.407000+00:00"
   },
   {
     "id": "TM1598752",
@@ -691,12 +698,5 @@
     "is_resolved": true,
     "update_count": 9,
     "last_modified": "2026-11-12T07:07:07.697000+00:00"
-  },
-  {
-    "id": "EX1527500",
-    "status": "serviceRestored",
-    "is_resolved": true,
-    "update_count": 7,
-    "last_modified": "2026-10-28T00:55:49.090000+00:00"
   }
 ]
