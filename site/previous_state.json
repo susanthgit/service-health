@@ -1,12 +1,5 @@
 [
   {
-    "id": "EX1612188",
-    "status": "serviceDegradation",
-    "is_resolved": false,
-    "update_count": 1,
-    "last_modified": "2026-12-31T12:00:09.420000+00:00"
-  },
-  {
     "id": "TM1611196",
     "status": "serviceDegradation",
     "is_resolved": false,
@@ -52,8 +45,8 @@
     "id": "EX1598977",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 9,
-    "last_modified": "2026-12-30T17:36:52.407000+00:00"
+    "update_count": 10,
+    "last_modified": "2026-12-31T17:54:42.963000+00:00"
   },
   {
     "id": "TM1598752",
@@ -343,11 +336,18 @@
     "last_modified": "2026-12-09T22:25:23.287000+00:00"
   },
   {
-    "id": "OP1611128",
+    "id": "EX1612188",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 5,
-    "last_modified": "2026-12-31T11:21:42.350000+00:00"
+    "update_count": 1,
+    "last_modified": "2026-12-31T12:26:18.367000+00:00"
+  },
+  {
+    "id": "OP1611128",
+    "status": "falsePositive",
+    "is_resolved": true,
+    "update_count": 6,
+    "last_modified": "2026-12-31T12:15:57.977000+00:00"
   },
   {
     "id": "CP1584528",
