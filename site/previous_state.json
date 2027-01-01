@@ -339,15 +339,8 @@
     "id": "EX1612188",
     "status": "serviceDegradation",
     "is_resolved": false,
-    "update_count": 1,
-    "last_modified": "2026-12-31T12:26:18.367000+00:00"
-  },
-  {
-    "id": "OP1611128",
-    "status": "falsePositive",
-    "is_resolved": true,
-    "update_count": 6,
-    "last_modified": "2026-12-31T12:15:57.977000+00:00"
+    "update_count": 2,
+    "last_modified": "2027-01-01T11:01:48.963000+00:00"
   },
   {
     "id": "CP1584528",
@@ -698,5 +691,12 @@
     "is_resolved": true,
     "update_count": 2,
     "last_modified": "2026-10-28T19:18:45.373000+00:00"
+  },
+  {
+    "id": "CP1528503",
+    "status": "serviceRestored",
+    "is_resolved": true,
+    "update_count": 2,
+    "last_modified": "2026-10-28T12:48:23.897000+00:00"
   }
 ]
